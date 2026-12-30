@@ -1,17 +1,17 @@
-{% set version = "1.0.13" %}
+{% set version = "1.1.0" %}
 
 package:
   name: shortuuid
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/shortuuid/shortuuid-{{ version }}.tar.gz
-  sha256: 3bb9cf07f606260584b1df46399c0b87dd84773e7b25912b7e391e30797c5e72
+  url: https://files.pythonhosted.org/packages/source/s/shortuuid/shortuuid-{{ version }}.tar.gz
+  sha256: a0e74a1c4b24ae603718792d54fae07beac02cc80d082eafefecc86c39f2bf56
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
   entry_points:
     - shortuuid = shortuuid.cli:cli
 
