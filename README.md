@@ -3,16 +3,17 @@ About shortuuid-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/shortuuid-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/skorokithakis/shortuuid
+Home: https://pypi.org/project/shortuuid
 
 Package license: BSD-3-Clause
 
 Summary: A generator library for concise, unambiguous and URL-safe UUIDs
 
+Development: https://github.com/skorokithakis/shortuuid
+
 A library that generates short, pretty, unambiguous unique IDs by using an
 extensive, case-sensitive alphabet and omitting similar-looking letters and
 numbers.
-
 
 Current build status
 ====================
